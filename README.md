@@ -1,5 +1,7 @@
 # Awesome AI Agent Skills
 
+🤖 [AI Agents Directory — all major agents available now](AGENTS.md)
+
 ![Status](https://img.shields.io/badge/status-curated-brightgreen) ![Focus](https://img.shields.io/badge/focus-AI%20agents-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
 > A curated list of AI agent skills, tools, and resources.
